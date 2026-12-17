@@ -1,6 +1,6 @@
 # Zilber's exponential-algebraic closedness conjecture in three variables
 
-Paper: *Zilber's exponential-algebraic closedness conjecture in three variables* (link to be added).
+Paper: *Zilber's exponential-algebraic closedness conjecture in three variables* ([doi:10.5281/zenodo.25343315](https://doi.org/10.5281/zenodo.25343315)).
 
 Julius Chandler, XTT. AI systems produced the results, proofs and Lean formalisation under the author’s direction at XTT.
 

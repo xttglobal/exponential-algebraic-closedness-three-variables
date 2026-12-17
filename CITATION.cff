@@ -16,3 +16,14 @@ keywords:
   - "Zilber's conjecture"
   - "rotund varieties"
   - "Lean 4"
+preferred-citation:
+  type: unpublished
+  title: "Zilber's exponential-algebraic closedness conjecture in three variables"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.25343315"
+  url: "https://doi.org/10.5281/zenodo.25343315"
+  year: 2026
