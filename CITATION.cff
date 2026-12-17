@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "Zilber's exponential-algebraic closedness conjecture in three variables: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/exponential-algebraic-closedness-three-variables"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-17
+keywords:
+  - "complex exponentiation"
+  - "exponential-algebraic closedness"
+  - "Zilber's conjecture"
+  - "rotund varieties"
+  - "Lean 4"

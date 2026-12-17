@@ -1,0 +1,21 @@
+name = "Eac3"
+version = "1.0.0"
+defaultTargets = ["Eac3"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[require]]
+name = "eac21"
+git = "https://github.com/ZiconMiyonowiki/model-theory-lean-EAC21"
+rev = "f427906ba88a5a2e535999bd12ed0492c3d7d4d3"
+
+[[lean_lib]]
+name = "Eac3"
+
+[[lean_lib]]
+name = "ThirdParty"
+globs = ["ThirdParty.+"]
